@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`b8637ce`](https://github.com/stdlib-js/stdlib/commit/b8637ce22e6a0e068d7ef1775264a8273daf6324) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/pdf` [(#17994)](https://github.com/stdlib-js/stdlib/pull/17994) _(by Raj Prakash)_
 -   [`622f433`](https://github.com/stdlib-js/stdlib/commit/622f43311919d8e8a81396d8183bebcb441eafca) - **test:** migrate `stats/base/dists/erlang/pdf` to ULP-based assertions [(#16092)](https://github.com/stdlib-js/stdlib/pull/16092) _(by Philipp Burckhardt, Athan Reines)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`b57089d`](https://github.com/stdlib-js/stdlib/commit/b57089da4b646239adde37e44487601f657f92fa) - **bench:** generate arrays of random variates directly _(by Athan Reines)_
@@ -50,11 +51,12 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Kamal Singh Rautela
 -   Philipp Burckhardt
+-   Raj Prakash
 
 </section>
 
